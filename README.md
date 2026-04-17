@@ -1,16 +1,19 @@
-## Hi there 👋
+# Anuj Dhiman
+Blockchain & Rust Engineer | DeFi Systems | Cross-Chain | AI
 
-<!--
-**enosuity/enosuity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Portfolio: https://responsible-horse-fe0.notion.site/Anuj-Dhiman-Blockchain-Architect-DeFi-Engineer-345fb844e9ec80d7a552eebb0241296f
 
-Here are some ideas to get you started:
+## About Me
+I build production-grade blockchain systems including:
+- Decentralized Exchanges (DEX)
+- Cross-chain infrastructure (MPC)
+- Crypto payment systems
+- High-performance Rust backends
+- AI + blockchain integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Rust • Solidity • TypeScript • Node.js • Solana • Ethereum • Polygon
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/anuj-dhiman-9419316b/
+Email: anujcorporation.info@gmail.com
